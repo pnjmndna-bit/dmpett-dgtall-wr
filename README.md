@@ -1,1 +1,0 @@
-# dompett-digitall-wr
